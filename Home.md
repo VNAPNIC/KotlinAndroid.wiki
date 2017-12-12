@@ -1,7 +1,7 @@
 # Basic
 ## Nội dung
 - [Val và var](https://github.com/VNAPNIC/KotlinAndroid/wiki#1-val-v%C3%A0-var)
-- [Kiểu dữ liệu](https://github.com/VNAPNIC/KotlinAndroid/wiki#2-ki%E1%BB%83u-d%E1%BB%AF-li%E1%BB%87u)
+- [Kiểu dữ liệu](https://github.com/VNAPNIC/KotlinAndroid/wiki#2-ki%C3%AA%CC%89u-d%C6%B0%CC%83-li%C3%AA%CC%A3u)
 - [Null safety](https://#)
 - [Toán tử so sánh](https://#)
 - [Check kiểu và casting](https://#)
