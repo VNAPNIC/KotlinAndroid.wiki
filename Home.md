@@ -76,4 +76,14 @@ Từ Kotlin 1.1, khi sử dụng một số có nhiều chữ số, ta c
 Trong Java, number được lưu trữ như một cách vật lý kiểu dữ liệu nguyên thủy của JVM trừ khi chúng ta cần biến đó có thể gán được bằng null (VD: `int?`) hoặc có thể sử dụng với generic.
 Trong trường hợp đó, numbner sẽ được boxing - tức là tự wrap kiểu nguyên thủy đó để nó trở thành kiểu `object` .
 > **Note**: khi boxing, định danh của number **Không nhất thiết được giữ lại**
+```Kotlin
+    val a: Int = 10000
+    print(a === a) // Prints 'true'
+    val boxedA: Int? = a
+    val anotherBoxedA: Int? = a
+    print(boxedA === anotherBoxedA) // !!!Prints 'false'!!!
+```
+Với toán tử `===` , boxedA và anotherBoxedA bằng nhau khi và chỉ khi 2 biến này trỏ đến cùng 1 đối tượng. Trong trường hợp này, khi gán giá trị `10000` cho biến `a`.`10000` sẽ được boxing thành kiểu `Int`. Bởi vậy, theo những suy luận bình thường, biến `boxedA` và `anotherBoxedA` sẽ trỏ đến 2 vùng nhớ khác nhau. Bởi vậy, `boxedA ===== anotherBoxedA` trả về `false`
+
+Thử lại với `a = 127`
 
