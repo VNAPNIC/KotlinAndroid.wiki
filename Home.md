@@ -1,7 +1,7 @@
 # Basic
 ## Nội dung
-- [Val và var](https://github.com/VNAPNIC/KotlinAndroid/wiki##-1.-Val-và-var)
-- [Kiểu dữ liệu](https://github.com/VNAPNIC/KotlinAndroid/wiki#2.-Kiểu-dữ-liệu)
+- [Val và var](https://github.com/VNAPNIC/KotlinAndroid/wiki#1-val-v%C3%A0-var)
+- [Kiểu dữ liệu](https://github.com/VNAPNIC/KotlinAndroid/wiki#2-ki%E1%BB%83u-d%E1%BB%AF-li%E1%BB%87u)
 - [Null safety](https://#)
 - [Toán tử so sánh](https://#)
 - [Check kiểu và casting](https://#)
@@ -32,7 +32,7 @@ Với Kotlin, chúng ta có từ khóa `var` để khai báo biến và `val `đ
 Note:
 - Kotlin không yêu cầu dấu `; ` sau mỗi statement nữa
 - Cơ chế giúp Kotlin tự xác định kiểu của biến gọi là Type inference, ngoài tự suy ra kiểu biến, cơ chế này còn sử dụng trong **single-expression function** (sẽ nói sau), làm cho boilerplate code giảm đi rất nhiều
-## 2. Kiểu dữ liệu
+## 2. kiểu dữ liệu
 Everything trong kotlin đều là đối tượng, không còn dữ liệu kiêu nguyên thủy (primitive type) nữa.
 Điều này giúp cho mọi biến đều sử dụng được generic, gọi được các function, property hoặc có thể gán được bằng ` null`
 
